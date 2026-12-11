@@ -1,15 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="700" viewBox="0 180 1080 700">
-  <rect y="180" width="1080" height="700" fill="#b20000"/>
-  <g fill="#ffffff" font-family="'Courier New', Courier, monospace" font-weight="bold">
-    <text x="540" y="330" font-size="120" text-anchor="middle">WARNING</text>
-    <g font-size="29">
-      <text x="105" y="470">Notice what you are doing right now.</text>
-      <text x="105" y="512">Notice where your attention goes.</text>
-      <text x="105" y="596">Every hour spent scrolling, tweaking configs,</text>
-      <text x="105" y="638">or pretending to work is wasted for good.</text>
-      <text x="105" y="722">Wake up. Stop larping. Build something real.</text>
-      <text x="105" y="764">It does not need to be clean, clever, or finished.</text>
-      <text x="105" y="806">It needs to exist.</text>
-    </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 265" width="100%">
+  <rect width="800" height="265" fill="#000000" rx="6" stroke="#30363D" stroke-width="1"/>
+
+  <rect x="330" y="24" width="140" height="28" fill="#B91C1C"/>
+  <text x="400" y="44" text-anchor="middle" fill="#FFFFFF" font-family="'Courier New', Consolas, monospace" font-size="18" font-weight="bold" letter-spacing="4">WARNING</text>
+
+  <g fill="#E6EDF3" font-family="'Courier New', Consolas, monospace" font-size="13.5" letter-spacing="0.4">
+    <text x="180" y="88">Notice what you are doing right now.</text>
+    <text x="180" y="108">Notice where your attention goes.</text>
+
+    <text x="180" y="140" fill="#8B949E">Every hour spent scrolling, tweaking configs,</text>
+    <text x="180" y="160" fill="#8B949E">or pretending to work is wasted for good.</text>
+
+    <text x="180" y="192" fill="#FFFFFF" font-weight="bold">Wake up. Stop larping. Build something real.</text>
+    <text x="180" y="212">It does not need to be clean, clever, or finished.</text>
+    <text x="180" y="232" fill="#FFFFFF" font-weight="bold">It needs to exist.</text>
   </g>
 </svg>
