@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080">
+  <rect width="1080" height="1080" fill="#b20000"/>
+  <g fill="#ffffff" font-family="'Courier New', Courier, monospace" font-weight="bold">
+    <text x="540" y="330" font-size="120" text-anchor="middle">WARNING</text>
+    <g font-size="29">
+      <text x="105" y="470">Notice what you are doing right now.</text>
+      <text x="105" y="512">Notice where your attention goes.</text>
+      <text x="105" y="596">Every hour spent scrolling, tweaking configs,</text>
+      <text x="105" y="638">or pretending to work is wasted for good.</text>
+      <text x="105" y="722">Wake up. Stop larping. Build something real.</text>
+      <text x="105" y="764">It does not need to be clean, clever, or finished.</text>
+      <text x="105" y="806">It needs to exist.</text>
+    </g>
+  </g>
+</svg>
