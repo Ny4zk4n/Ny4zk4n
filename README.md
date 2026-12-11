@@ -1,1 +1,1 @@
-<img src="./warning.svg" alt="WARNING" width="100%" />
+<img src="./warning.svg?v=2" alt="WARNING" width="100%" />
