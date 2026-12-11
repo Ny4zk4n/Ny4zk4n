@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080">
-  <rect width="1080" height="1080" fill="#b20000"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="700" viewBox="0 180 1080 700">
+  <rect y="180" width="1080" height="700" fill="#b20000"/>
   <g fill="#ffffff" font-family="'Courier New', Courier, monospace" font-weight="bold">
     <text x="540" y="330" font-size="120" text-anchor="middle">WARNING</text>
     <g font-size="29">
